@@ -68,7 +68,7 @@ export const Header: React.FC = () => {
         {/* Logo Mobile */}
         <Link href="/dashboard" className="md:hidden flex items-center gap-2">
           <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-sky-500 to-cyan-400 p-0.5 shadow-glow-cyan flex items-center justify-center">
-            <img src="/logo-jrbtc.svg" alt="JRBTC-TECH" className="w-full h-full object-contain rounded-md" />
+            <img src="/logo-jrbtc.svg" alt="JRBTC-TECH" width="32" height="32" className="w-full h-full object-contain rounded-md" />
           </div>
           <span className="font-heading font-extrabold text-sm text-white tracking-wide">
             JRBTC-TECH
@@ -185,7 +185,7 @@ export const Header: React.FC = () => {
               <div className="flex items-center justify-between pb-4 border-b border-slate-800">
                 <div className="flex items-center gap-2.5">
                   <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-sky-500 to-cyan-400 p-0.5 flex items-center justify-center">
-                    <img src="/logo-jrbtc.svg" alt="JRBTC-TECH" className="w-full h-full object-contain rounded-lg" />
+                    <img src="/logo-jrbtc.svg" alt="JRBTC-TECH" width="36" height="36" className="w-full h-full object-contain rounded-lg" />
                   </div>
                   <div>
                     <h3 className="font-bold text-sm text-white">JRBTC-TECH</h3>

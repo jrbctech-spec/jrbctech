@@ -96,7 +96,7 @@ export const Sidebar: React.FC = () => {
         {/* Brand Logo & Name */}
         <Link href="/dashboard" className="flex items-center gap-3 px-2 py-3 mb-6 group">
           <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-500 to-cyan-400 p-0.5 shadow-glow-cyan flex items-center justify-center transition-transform group-hover:scale-105">
-            <img src="/logo-jrbtc.svg" alt="JRBTC-TECH" className="w-full h-full object-contain rounded-[10px]" />
+            <img src="/logo-jrbtc.svg" alt="JRBTC-TECH" width="40" height="40" className="w-full h-full object-contain rounded-[10px]" />
           </div>
           <div>
             <h1 className="font-heading font-extrabold text-base tracking-wider bg-gradient-to-r from-sky-400 via-cyan-300 to-white bg-clip-text text-transparent">

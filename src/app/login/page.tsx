@@ -96,7 +96,7 @@ export default function LoginPage() {
         {/* Logotipo e Apresentação */}
         <div className="text-center space-y-2">
           <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-sky-500 to-cyan-400 p-1 mx-auto shadow-glow-cyan flex items-center justify-center mb-3">
-            <img src="/logo-jrbtc.svg" alt="JRBTC-TECH Logo" className="w-full h-full object-contain rounded-[14px]" />
+            <img src="/logo-jrbtc.svg" alt="JRBTC-TECH Logo" width="64" height="64" className="w-full h-full object-contain rounded-[14px]" />
           </div>
           <h1 className="font-heading text-2xl sm:text-3xl font-extrabold tracking-tight bg-gradient-to-r from-sky-400 via-cyan-300 to-white bg-clip-text text-transparent">
             JRBTC-TECH

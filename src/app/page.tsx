@@ -64,7 +64,7 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2.5">
             <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-sky-500 to-cyan-400 flex items-center justify-center shadow-glow-cyan">
-              <img src="/logo-jrbtc.svg" alt="JRBTC-TECH" className="w-7 h-7 object-contain" />
+              <img src="/logo-jrbtc.svg" alt="JRBTC-TECH" width="28" height="28" className="w-7 h-7 object-contain" />
             </div>
             <div>
               <span className="font-heading font-extrabold text-base bg-gradient-to-r from-sky-400 to-cyan-300 bg-clip-text text-transparent">JRBTC-TECH</span>
@@ -308,7 +308,7 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div className="flex items-center gap-2">
             <div className="w-7 h-7 rounded-lg bg-gradient-to-tr from-sky-500 to-cyan-400 flex items-center justify-center">
-              <img src="/logo-jrbtc.svg" alt="JRBTC-TECH" className="w-5 h-5 object-contain" />
+              <img src="/logo-jrbtc.svg" alt="JRBTC-TECH" width="20" height="20" className="w-5 h-5 object-contain" />
             </div>
             <span><strong className="text-slate-300">JRBTC-TECH</strong> · CNPJ 45.123.456/0001-89</span>
           </div>

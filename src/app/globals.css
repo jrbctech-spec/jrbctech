@@ -75,3 +75,23 @@ body {
 .glow-animation {
   animation: pulseGlow 3s infinite;
 }
+
+/* Logo / SVG sizing helpers to prevent layout shifts */
+.logo, img.logo {
+  width: 48px;
+  height: 48px;
+  max-width: 100%;
+  max-height: 48px;
+  object-fit: contain;
+  display: block;
+}
+
+svg.logo {
+  width: 48px;
+  height: 48px;
+  max-width: 100%;
+  max-height: 48px;
+  display: block;
+  /* ensure SVG doesn't shrink unexpectedly in flex containers */
+  flex: 0 0 auto;
+}
